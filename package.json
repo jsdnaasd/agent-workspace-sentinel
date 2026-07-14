@@ -1,0 +1,26 @@
+{
+  "name": "agent-workspace-sentinel",
+  "version": "0.1.0",
+  "description": "Preflight trust scanner for repositories handed to coding agents",
+  "type": "module",
+  "bin": {
+    "agent-workspace-sentinel": "./bin/agent-workspace-sentinel.js"
+  },
+  "scripts": {
+    "scan": "node ./bin/agent-workspace-sentinel.js .",
+    "test": "node --test",
+    "demo:scan": "node ./bin/agent-workspace-sentinel.js ./samples/unsafe-workspace --fail-on none",
+    "demo:json": "node ./bin/agent-workspace-sentinel.js ./samples/unsafe-workspace --json --fail-on none"
+  },
+  "keywords": [
+    "llm-agents",
+    "coding-agents",
+    "agent-security",
+    "prompt-injection",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
